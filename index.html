@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background-color: #fffdf3; 
+      color: #4a4a4a;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 30px;
+      background-color: #ffffff;
+      position: sticky;
+      top: 0px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    }
+
+    .logo-parent {
+      width: 10%;
+    }
+
+    .navbar-links {
+      width: 70%;
+      display: flex;
+      justify-content: space-evenly;
+    }
+
+    .navbar-links a {
+      color: #1b4965;
+      font-weight: bold;
+      font-family: sans-serif;
+      text-decoration: none;
+      font-size: 1.3rem;
+      transition: 0.3s;
+    }
+
+    .navbar-links a:hover {
+      color: #f4c430; 
+    }
+
+    .lets-talk {
+      background-color: #ffe15d; 
+      color: #1b4965;
+      padding: 10px;
+      width: 8%;
+      text-decoration: none;
+      text-align: center;
+      border-radius: 25px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .lets-talk:hover {
+      background-color: #f4c430;
+      color: #ffffff;
+    }
+
+    .web-developer-container {
+      font-family: sans-serif;
+      background-color: #fffaf0; /* pale warm beige instead of cyan */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2% 5%;
+    }
+
+    .web-developer {
+      width: 40%;
+    }
+
+    .web-developer h1 {
+      font-size: 2.3rem;
+      color: #1b4965;
+    }
+
+    .web-developer p {
+      text-align: justify;
+      color: #555;
+    }
+
+    .my-profile {
+      width: 45%;
+      border-radius: 12px;
+      background-color: #fff8d6; 
+      padding: 5px;
+    }
+
+    .web-developer-links a {
+      background-color: #a7c7e7; 
+      color: #1b4965;
+      padding: 10px 15px;
+      text-decoration: none;
+      border-radius: 25px;
+      margin: 0px 10px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .web-developer-links a:nth-child(2) {
+      background-color: #ffe15d; 
+    }
+
+    .web-developer-links a:hover {
+      background-color: #1b4965;
+      color: white;
+    }
+
+    .about-me-container {
+      background-color: #ffffff;
+    }
+
+    .about-me {
+      width: 45%;
+    }
+
+    .about-me h2 {
+      color: #1b4965;
+    }
+
+    .about-me p {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: #555;
+    }
+
+    .about-left {
+      position: relative;
+    }
+
+    .project-count {
+      position: absolute;
+      bottom: 0%;
+      right: 15%;
+      padding: 10px;
+      border-radius: 10px;
+      background-color: #fff8d6;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .project-count p {
+      color: #73a9ad; 
+    }
+
+    .about-my-profile {
+      width: 70%;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+      border: 2px solid #fff8d6;
+    }
+  </style>
+</head>
+
+<body>
+  <nav class="navbar">
+    <a href="" class="logo-parent">
+      <img src="./logo.jpg" width="50px" height="50px" alt="">
+    </a>
+    <div class="navbar-links">
+      <a href="">Home</a>
+      <a href="">About Us</a>
+      <a href="">Services</a>
+      <a href="">Skill</a>
+      <a href="">Work</a>
+      <a href="">Pricing</a>
+      <a href="">Testimonial</a>
+    </div>
+    <a href="" class="lets-talk">Lets Talk</a>
+  </nav>
+
+  <div class="web-developer-container">
+    <div class="web-developer">
+      <h1>Hey! I am a web developer</h1>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, totam magnam est eligendi vitae illo ex,
+        commodi ad</p>
+      <div class="web-developer-links">
+        <a href="">LEARN MORE</a>
+        <a href="">HIRE ME</a>
+      </div>
+    </div>
+    <img class="my-profile" src="./p.jpeg" width="30%" alt="">
+  </div>
+
+  <div class="web-developer-container about-me-container">
+    <div class="about-left">
+      <img class="about-my-profile" src="./pp.jpeg" width="30%" alt="">
+      <div class="project-count">
+        <h2>Web Designer</h2>
+        <p>180+ Project Complete</p>
+      </div>
+    </div>
+
+    <div class="about-me">
+      <h3>About me</h3>
+      <h2>I am a Passionate Web Designer</h2>
+      <p>Obviously I am a Web Designer. Web Developer with over 7 years of the best experience. Experienced with
+        all stages of the development cycle for ourself dynamic web projects. The as opposed to using Content
+        here, content here, making it look like readable English.</p>
+      <h2>smart work</h2>
+      <p>A part of the team that has built the front-end for an enterprise-level web application in AngularJS.
+        I've been a part of a team that has built.</p>
+      <h2>modern work</h2>
+      <p>I've worked with a wide range of technologies, including MS SQL Server and Python. One of my favorite
+        characteristics of an employer is their passion for the work they are doing.</p>
+    </div>
+  </div>
+
+</body>
+</html>
